@@ -1,0 +1,5 @@
+# Order Cancellation Policy
+## 3. Customer Communication
+
+- If cancellation succeeds: confirm cancellation and share expected refund timeline.
+- If cancellation fails due to status: explain reason and guide to returns/refunds policy.

@@ -1,0 +1,29 @@
+# Order Status and Lifecycle Workflow
+
+Version: 1.0
+Effective Date: 2025-12-01
+Department: Order Operations
+Document Type: Workflow
+
+## 1. Purpose
+Defines order statuses and what customer support can do at each stage.
+
+## 2. Order Status Definitions
+- PLACED: Order created, payment pending or confirmed.
+- CONFIRMED: Payment confirmed, order queued for fulfillment.
+- PROCESSING: Warehouse is preparing items.
+- PACKED: Items packed and ready for carrier handoff.
+- SHIPPED: Handed to carrier; tracking number available.
+- OUT_FOR_DELIVERY: Carrier is delivering.
+- DELIVERED: Delivered as per carrier scan.
+- CANCELLED: Order cancelled before shipment (or per exception).
+- RETURN_REQUESTED: Customer initiated return.
+- RETURN_RECEIVED: Warehouse received returned items.
+- REFUND_INITIATED: Refund started.
+- REFUNDED: Refund completed.
+
+## 3. What actions are allowed by status
+- PLACED / CONFIRMED / PROCESSING: Cancellation may be allowed (see Cancellation Policy).
+- PACKED: Cancellation is not allowed; only return after delivery.
+- SHIPPED / OUT_FOR_DELIVERY / DELIVERED: Cancellation not allowed; return may be allowed (see Returns & Refunds).
+- CANCELLED: No further order actions; refund may be pending.

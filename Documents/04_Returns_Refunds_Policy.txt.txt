@@ -1,0 +1,26 @@
+# Returns and Refunds Policy
+
+Version: 1.0
+Effective Date: 2025-12-01
+Department: Returns
+Document Type: Policy
+
+## 1. Purpose
+Defines return eligibility, windows, and refund timelines.
+
+## 2. Return Window
+- Most items: return within 30 days of delivery.
+- Electronics: return within 15 days of delivery.
+- Final sale items: not returnable.
+
+## 3. Return Eligibility Conditions
+- Item must be in original condition.
+- Include original packaging when possible.
+- Refund is issued to original payment method after return is received.
+
+## 4. Refund Timeline (after return received)
+- Refund initiation: within 48 hours of RETURN_RECEIVED.
+- Refund completion: typically 3–7 business days depending on bank/payment provider.
+
+## 5. Exceptions
+- Damaged/defective items: eligible for replacement or refund; escalate to Customer Service Escalation SOP.

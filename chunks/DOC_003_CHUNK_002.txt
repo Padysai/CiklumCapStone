@@ -1,0 +1,6 @@
+# Shipping Expedite Policy
+## 2. Eligibility Rules
+
+- Expedited shipping can be requested ONLY if status is PLACED or CONFIRMED.
+- If status is PROCESSING or later, expedited shipping cannot be applied.
+- Expedited shipping is not available for oversized items.

@@ -1,0 +1,6 @@
+# Order Cancellation Policy
+## 2. Eligibility Rules
+
+- Orders can be cancelled ONLY if status is PLACED, CONFIRMED, or PROCESSING.
+- Orders in PACKED, SHIPPED, OUT_FOR_DELIVERY, or DELIVERED cannot be cancelled.
+- If cancellation is not allowed, advise the customer to use the return process after delivery.

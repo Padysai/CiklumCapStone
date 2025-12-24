@@ -1,0 +1,4 @@
+# Shipping Expedite Policy
+## 1. Purpose
+
+Defines whether and when shipping can be expedited.

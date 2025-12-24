@@ -1,0 +1,7 @@
+# Order Status and Lifecycle Workflow
+## 3. What actions are allowed by status
+
+- PLACED / CONFIRMED / PROCESSING: Cancellation may be allowed (see Cancellation Policy).
+- PACKED: Cancellation is not allowed; only return after delivery.
+- SHIPPED / OUT_FOR_DELIVERY / DELIVERED: Cancellation not allowed; return may be allowed (see Returns & Refunds).
+- CANCELLED: No further order actions; refund may be pending.

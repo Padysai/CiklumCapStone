@@ -1,0 +1,23 @@
+# Shipping Expedite Policy
+
+Version: 1.0
+Effective Date: 2025-12-01
+Department: Logistics
+Document Type: Policy
+
+## 1. Purpose
+Defines whether and when shipping can be expedited.
+
+## 2. Eligibility Rules
+- Expedited shipping can be requested ONLY if status is PLACED or CONFIRMED.
+- If status is PROCESSING or later, expedited shipping cannot be applied.
+- Expedited shipping is not available for oversized items.
+
+## 3. Options and Fees
+- Standard -> Express upgrade fee: $9.99
+- Express delivery estimate: 1–2 business days after shipment.
+- Standard delivery estimate: 3–5 business days after shipment.
+
+## 4. Customer Communication
+- If eligible: confirm fee and updated ETA.
+- If not eligible: explain why and provide current delivery estimate and tracking (if shipped).

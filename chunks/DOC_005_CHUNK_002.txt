@@ -1,0 +1,8 @@
+# Customer Service Escalation SOP
+## 2. Escalation Triggers
+
+- Customer disputes charges or requests chargeback.
+- Customer reports fraud or account takeover.
+- Item marked delivered but customer claims not received.
+- Damaged/defective item reported.
+- Refund delayed beyond policy timeline.

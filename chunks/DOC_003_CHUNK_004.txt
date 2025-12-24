@@ -1,0 +1,5 @@
+# Shipping Expedite Policy
+## 4. Customer Communication
+
+- If eligible: confirm fee and updated ETA.
+- If not eligible: explain why and provide current delivery estimate and tracking (if shipped).

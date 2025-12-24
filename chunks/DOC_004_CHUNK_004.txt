@@ -1,0 +1,5 @@
+# Returns and Refunds Policy
+## 4. Refund Timeline (after return received)
+
+- Refund initiation: within 48 hours of RETURN_RECEIVED.
+- Refund completion: typically 3–7 business days depending on bank/payment provider.

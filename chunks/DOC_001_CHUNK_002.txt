@@ -1,0 +1,15 @@
+# Order Status and Lifecycle Workflow
+## 2. Order Status Definitions
+
+- PLACED: Order created, payment pending or confirmed.
+- CONFIRMED: Payment confirmed, order queued for fulfillment.
+- PROCESSING: Warehouse is preparing items.
+- PACKED: Items packed and ready for carrier handoff.
+- SHIPPED: Handed to carrier; tracking number available.
+- OUT_FOR_DELIVERY: Carrier is delivering.
+- DELIVERED: Delivered as per carrier scan.
+- CANCELLED: Order cancelled before shipment (or per exception).
+- RETURN_REQUESTED: Customer initiated return.
+- RETURN_RECEIVED: Warehouse received returned items.
+- REFUND_INITIATED: Refund started.
+- REFUNDED: Refund completed.

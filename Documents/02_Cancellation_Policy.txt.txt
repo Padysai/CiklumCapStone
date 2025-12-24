@@ -1,0 +1,22 @@
+# Order Cancellation Policy
+
+Version: 1.0
+Effective Date: 2025-12-01
+Department: Customer Support
+Document Type: Policy
+
+## 1. Purpose
+Defines when an order can be cancelled and required customer communication.
+
+## 2. Eligibility Rules
+- Orders can be cancelled ONLY if status is PLACED, CONFIRMED, or PROCESSING.
+- Orders in PACKED, SHIPPED, OUT_FOR_DELIVERY, or DELIVERED cannot be cancelled.
+- If cancellation is not allowed, advise the customer to use the return process after delivery.
+
+## 3. Customer Communication
+- If cancellation succeeds: confirm cancellation and share expected refund timeline.
+- If cancellation fails due to status: explain reason and guide to returns/refunds policy.
+
+## 4. Refund Timeline (after cancellation)
+- Refund initiation: within 24 hours of successful cancellation.
+- Refund completion: typically 3–7 business days depending on payment method.

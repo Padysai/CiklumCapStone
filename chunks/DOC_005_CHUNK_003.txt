@@ -1,0 +1,7 @@
+# Customer Service Escalation SOP
+## 3. Escalation Steps
+
+1) Collect order id, customer contact, and issue summary.
+2) Check order status and key timestamps.
+3) Create escalation ticket with category and priority.
+4) Provide customer a reference id and expected response time (24–48 hours).

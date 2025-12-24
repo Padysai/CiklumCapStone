@@ -1,0 +1,4 @@
+# Order Cancellation Policy
+## 1. Purpose
+
+Defines when an order can be cancelled and required customer communication.

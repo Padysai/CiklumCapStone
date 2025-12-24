@@ -1,0 +1,4 @@
+# Order Status and Lifecycle Workflow
+## 1. Purpose
+
+Defines order statuses and what customer support can do at each stage.

@@ -1,0 +1,18 @@
+{
+  "doc_id": "DOC_005",
+  "file_name": "05_Customer_Service_Escalation.txt.txt",
+  "title": "Customer Service Escalation SOP",
+  "department": "Customer Support",
+  "doc_type": "Workflow",
+  "version": "1.0",
+  "effective_date": "2025-12-01",
+  "summary": "Defines escalation triggers and next steps.",
+  "keywords": [
+    "customer",
+    "service",
+    "escalation",
+    "sop",
+    "support",
+    "workflow"
+  ]
+}

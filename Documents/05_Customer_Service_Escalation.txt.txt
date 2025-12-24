@@ -1,0 +1,22 @@
+# Customer Service Escalation SOP
+
+Version: 1.0
+Effective Date: 2025-12-01
+Department: Customer Support
+Document Type: Workflow
+
+## 1. Purpose
+Defines escalation triggers and next steps.
+
+## 2. Escalation Triggers
+- Customer disputes charges or requests chargeback.
+- Customer reports fraud or account takeover.
+- Item marked delivered but customer claims not received.
+- Damaged/defective item reported.
+- Refund delayed beyond policy timeline.
+
+## 3. Escalation Steps
+1) Collect order id, customer contact, and issue summary.
+2) Check order status and key timestamps.
+3) Create escalation ticket with category and priority.
+4) Provide customer a reference id and expected response time (24–48 hours).

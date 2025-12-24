@@ -1,0 +1,16 @@
+{
+  "doc_id": "DOC_003",
+  "file_name": "03_Shipping_Expedite_Policy.txt.txt",
+  "title": "Shipping Expedite Policy",
+  "department": "Logistics",
+  "doc_type": "Policy",
+  "version": "1.0",
+  "effective_date": "2025-12-01",
+  "summary": "Defines whether and when shipping can be expedited.",
+  "keywords": [
+    "shipping",
+    "expedite",
+    "policy",
+    "logistics"
+  ]
+}
